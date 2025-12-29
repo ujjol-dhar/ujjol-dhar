@@ -1,16 +1,35 @@
 ## Hi there 👋
+   
+🎓 BBA (Analytics & Big Data) graduate with hands-on experience in data analytics and applied machine learning
+📊 Worked as a Data Analyst Intern at Outlook Media and The Leather Story
+🤖 Built end-to-end ML projects including consumer analytics, forecasting, and assistive AI systems
+🚀 Currently focusing on analytics-driven problem solving and improving my ML fundamentals
 
-<!--
-**ujjol-dhar/ujjol-dhar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔧 What I Work On
 
-Here are some ideas to get you started:
+Data analysis & visualization
+Predictive modeling & forecasting
+NLP & sentiment analysis
+Applied machine learning projects
+Business-focused data insights
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tools & Technologies
+
+Python, SQL (Certified), Excel (Advanced – Certified)
+Power BI, R
+pandas, NumPy, scikit-learn
+Basic exposure: OpenCV, TensorFlow/Keras
+
+## 📁 What You’ll Find Here
+
+📌 Applied ML projects (with notebooks & explanations)
+📌 Analytics dashboards & forecasting models
+📌 Academic dissertation & end-to-end case studies
+
+## 📫 How to Reach Me
+
+📧 Email: ujjolforwork@gmail.com
+💼 LinkedIn: [linkedin.com/in/ujjoldhar](https://www.linkedin.com/in/ujjol-dhar25070134/)
+
+##⭐ Quick summary
+Analytics-focused graduate with real internship experience, strong foundations in Python, SQL, Power BI, and applied ML.
